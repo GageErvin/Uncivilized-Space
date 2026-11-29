@@ -305,8 +305,7 @@
     "strength": 12,
     "cost": 85,
     "uniques": [
-      "[+15]% Strength bonus for [All] units within [2] tiles",
-      "[+8]% Strength bonus for [Missile] units within [8] tiles",
+      "[This Unit] gains the [Master Coordinator I] promotion",
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
@@ -325,8 +324,8 @@
     "strength": 14,
     "cost": 130,
     "uniques": [
-      "[+15]% Strength bonus for [All] units within [2] tiles",
-      "[+12]% Strength bonus for [Missile] units within [10] tiles",
+      "[This Unit] gains the [Master Coordinator I] promotion",
+      "[This Unit] gains the [Master Coordinator II] promotion",
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
