@@ -11,6 +11,7 @@ Launch missiles, Conquer space. Enable 'permanent audio-visual mod.'
 
 ## Discarded Ideas (Mod Limitations) 
 - em phantom units
+- move % bonus from command ships to free promotes to avoid stacking
 - infestation takeover status
 - interference limiting sight on units only
 - Dyson ring circling a star 
