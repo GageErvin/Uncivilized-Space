@@ -210,15 +210,19 @@
   {
     "name": "Deployed Flechettes",
     "terrainsCanBeBuiltOn": [
-      "Land", "Water"
+      "Land",
+      "Water"
     ],
-    //img
     "uniques": [
       "Unpillagable",
       "Can be built outside your borders",
       "Adjacent enemy units ending their turn take [130] damage",
-      //"Gives a defensive bonus of [+35]%",
       "Remove [Deployed Flechettes] improvements from this tile <upon turn start>"
+    ],
+    "RGB": [
+      255,
+      0,
+      0
     ]
   },
   {

@@ -4,7 +4,6 @@ Launch missiles, Conquer space. Enable 'permanent audio-visual mod.'
 
 ## to-do
 
-- nerf flechettes?  add img at least
 - Events, Quests, Great people
 - quotes and text
 - Alt to generational for synth (aegis,null)
