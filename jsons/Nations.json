@@ -506,13 +506,7 @@
 		"uniques": [
 			"Comment [Computer-Only Civilization]",
 			"Triggers a [Computer Only Warning] event <upon turn start>",
-			"[100] Unit Supply",
-			"[40] Unit Supply per city",
-			"[500] units cost no maintenance",
-			"[-100]% Unhappiness from [Population] [in all cities]",
-			"[+1000 Happiness]",
-			"[+100]% [Production] [in all cities]",
-			"[+50]% Strength <for [Military] units> <when attacking>"
+			"[-100]% Unhappiness from [Population] [in all cities]"
 		],
 		"adjective": [
 			"Paperclip"
