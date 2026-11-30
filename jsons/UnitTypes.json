@@ -3,9 +3,10 @@
         "name": "Civilian",
         "movementType": "Land",
         "uniques": [
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Gain [6] [Culture]"
@@ -15,10 +16,11 @@
         "name": "Settler",
         "movementType": "Land",
         "uniques": [
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Ignores terrain cost <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Gain [10] [Culture]",
             "Founds a new city <by consuming this unit> <in [Gas Giant] tiles>",
@@ -48,8 +50,9 @@
         "name": "Scout",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -61,20 +64,24 @@
         "name": "Command Ship",
         "movementType": "Land",
         "uniques": [
-            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
             "Eliminates combat penalty for attacking across a coast <hidden from users>",
-            "Gain [5] [Culture]"
+            "Gain [5] [Culture]",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unbuildable <for [Aegis Directorate] Civilizations> <hidden from users>",
+            "Unbuildable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>"
         ]
     },
     {
         "name": "Station",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -88,8 +95,9 @@
         "name": "Drone",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -101,8 +109,9 @@
         "name": "Stealth Drone",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -113,8 +122,9 @@
         "name": "Thinking Drone",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -126,34 +136,41 @@
         "name": "Military",
         "movementType": "Land",
         "uniques": [
-            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
             "Eliminates combat penalty for attacking across a coast <hidden from users>",
-            "Gain [4] [Culture]"
+            "Gain [4] [Culture]",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unbuildable <for [Aegis Directorate] Civilizations> <hidden from users>",
+            "Unbuildable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>"
         ]
     },
     {
         "name": "Artillery",
         "movementType": "Land",
         "uniques": [
-            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
             "Eliminates combat penalty for attacking across a coast <hidden from users>",
-            "Gain [2] [Culture]"
+            "Gain [2] [Culture]",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unbuildable <for [Aegis Directorate] Civilizations> <hidden from users>",
+            "Unbuildable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>"
         ]
     },
     {
         "name": "Missile",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -178,8 +195,9 @@
         "name": "Stored Breach Pod",
         "movementType": "Air",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Cannot attack"
         ]
     },
@@ -187,8 +205,9 @@
         "name": "Munition",
         "movementType": "Air",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Cannot attack"
         ],
         "civilopediaText": [
@@ -201,8 +220,9 @@
         "name": "Slug",
         "movementType": "Air",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
@@ -221,16 +241,19 @@
         "name": "Sub",
         "movementType": "Land",
         "uniques": [
-            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "Triggers a [Unit Defeated Grief] event <upon being defeated>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
             "Eliminates combat penalty for attacking across a coast <hidden from users>",
             "Cannot attack",
             "Gain [5] [Culture]",
-            "[This Unit] gains [60] XP"
+            "[This Unit] gains [60] XP",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unbuildable <for [Aegis Directorate] Civilizations> <hidden from users>",
+            "Unbuildable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>"
         ],
         "civilopediaText": [
             {
@@ -239,23 +262,52 @@
         ]
     },
     {
-        "name": "Bio-Unit",
+        "name": "Cybernetic-Unit",
         "movementType": "Land",
         "uniques": [
-            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
-            "Unbuildable <for [Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",
             "Eliminates combat penalty for attacking across a coast <hidden from users>",
             "May heal outside of friendly territory",
-            "Gain [3] [Culture]"
+            "Gain [4] [Culture]",
+            "Unavailable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unavailable <for [z_ Galactic Paperclip Initiative] Civilizations> <hidden from users>",
+            "Unavailable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unavailable <for [Flat-Universe Society] Civilizations> <hidden from users>",
+            "Unavailable <for [Caldera Hegemony] Civilizations> <hidden from users>",
+            "Unavailable <for [Helios Glassworks] Civilizations> <hidden from users>",
+            "Unavailable <for [Mycelia Trade Guild] Civilizations> <hidden from users>",
+            "Unavailable <for [The Driftwood Compact] Civilizations> <hidden from users>",
+            "Unavailable <for [Aegis Directorate] Civilizations> <hidden from users>",
+            "Unavailable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>"
+        ]
+    },
+    {
+        "name": "Bio-Unit",
+        "movementType": "Land",
+        "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "May travel on Water tiles without embarking <hidden from users>",
+            "Ignores terrain cost <hidden from users>",
+            "Eliminates combat penalty for attacking over a river <hidden from users>",
+            "Eliminates combat penalty for attacking across a coast <hidden from users>",
+            "May heal outside of friendly territory",
+            "Gain [3] [Culture]",
+            "Unbuildable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+            "Unbuildable <for [Barbarians] Civilizations> <hidden from users>",
+            "Unavailable <for [Aegis Directorate] Civilizations>",
+            "Unavailable <for [Cryo-Logic Assembly] Civilizations>",
+            "Unavailable <for [The Ironbound Concord] Civilizations>",
+            "Unavailable <for [The Roche Choir] Civilizations>"
         ]
     },
     {
         "name": "Barbarian",
         "movementType": "Land",
         "uniques": [
+            "Free [Spore] appears <upon being defeated> <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
             "May travel on Water tiles without embarking <hidden from users>",
             "Ignores terrain cost <hidden from users>",
             "Eliminates combat penalty for attacking over a river <hidden from users>",

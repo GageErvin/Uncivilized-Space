@@ -5,7 +5,8 @@
     "movement": 1,
     "uniques": [
       "[10] Sight",
-      "Can see invisible [Stealth Drone] units"
+      "Can see invisible [Stealth Drone] units",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -14,7 +15,8 @@
     "movement": 1,
     "strength": 3,
     "uniques": [
-      "Can carry [4] [Munition] units"
+      "Can carry [4] [Munition] units",
+      "Comment [Cannot be built by any nation.]"
     ],
     "RGB": [
       85,
@@ -29,7 +31,24 @@
     "strength": 7,
     "uniques": [
       "[+125]% Strength bonus for [All] units within [1] tiles <when defending>",
-      "Can carry [4] [Slug] units"
+      "Can carry [4] [Slug] units",
+      "Comment [Cannot be built by any nation.]"
+    ]
+  },
+  {
+    "name": "Hab Station Settler",
+    "unitType": "Settler",
+    "cost": 500,
+    "movement": 2,
+    "uniques": [
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Requires at least [2] population",
+      "Excess Food converted to Production when under construction",
+      "Founds a new city <by consuming this unit> <in [All] tiles>",
+      "[-60]% production cost <for [AI player] Civilizations>",
+      "[+60]% production cost <for [AI player] Civilizations> <for [The Ironbound Concord] Civilizations>",
+      "[+60]% production cost <for [AI player] Civilizations> <for [The Roche Choir] Civilizations>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -42,8 +61,11 @@
       "Requires at least [2] population",
       "Excess Food converted to Production when under construction",
       "Founds a new city <by consuming this unit> <in [Ringed Terrestrial Planet] tiles>",
-      "Comment [(or other planets)]",
-      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>"
+      "Comment [(or other planets) ..Cannot be built for z_ Spore-Borne Parasite and Barbarians.]",
+      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>",
+      "Unbuildable <for [AI player] Civilizations>",
+      "Unbuildable <for [The Ironbound Concord] Civilizations>",
+      "Unbuildable <for [The Roche Choir] Civilizations>"
     ],
     "obsoleteWith": "Cryogenics"
   },
@@ -58,8 +80,11 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "Founds a new city <by consuming this unit> <in [Ringed Terrestrial Planet] tiles>",
-      "Comment [(or other planets)]",
-      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>"
+      "Comment [(or other planets) ..Cannot be built for z_ Spore-Borne Parasite and Barbarians.]",
+      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>",
+      "Unbuildable <for [The Roche Choir] Civilizations>",
+      "Unbuildable <for [The Ironbound Concord] Civilizations>",
+      "Unbuildable <for [AI player] Civilizations>"
     ],
     "obsoleteWith": "Artificial Super Intelligence"
   },
@@ -75,8 +100,11 @@
       "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
       "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
       "Founds a new city <by consuming this unit> <in [Ringed Terrestrial Planet] tiles>",
-      "Comment [(or other planets)]",
-      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>"
+      "Comment [(or other planets) ..Cannot be built for z_ Spore-Borne Parasite and Barbarians.]",
+      "Founds a new city <by consuming this unit> <in [All] tiles> <for [AI player] Civilizations>",
+      "Unbuildable <for [The Roche Choir] Civilizations>",
+      "Unbuildable <for [The Ironbound Concord] Civilizations>",
+      "Unbuildable <for [AI player] Civilizations>"
     ]
   },
   {
@@ -93,7 +121,9 @@
       "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
       "Can build [Land] improvements on tiles",
-      "Can build [Water] improvements on tiles <hidden from users>"
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]",
+      "May create improvements on water resources <hidden from users>"
     ]
   },
   {
@@ -106,7 +136,8 @@
       "Can transform to [Repairforming Swarm] <after discovering [Zero-G Fabrication]>",
       "Can transform to [Signalforming Swarm] <after discovering [Artificial Super Intelligence]>",
       "Can transform to [Astraforming Swarm]",
-      "Cannot move"
+      "Cannot move",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -119,7 +150,8 @@
       "Can transform to [Astraforming Swarm]",
       "Can transform to [Screenforming Swarm] <after discovering [Engagement Boost]>",
       "Can transform to [Signalforming Swarm] <after discovering [Artificial Super Intelligence]>",
-      "Cannot move"
+      "Cannot move",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -134,7 +166,8 @@
       "Can transform to [Astraforming Swarm]",
       "Can transform to [Screenforming Swarm] <after discovering [Engagement Boost]>",
       "Can transform to [Repairforming Swarm] <after discovering [Zero-G Fabrication]>",
-      "Cannot move"
+      "Cannot move",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -143,9 +176,10 @@
     "cost": 5,
     "movement": 2,
     "strength": 2,
-    "uniqueTo": "Spore-Borne Parasite",
+    "uniqueTo": "z_ Spore-Borne Parasite",
     "uniques": [
-      "[+200]% Strength <when attacking>",
+      "[+300]% Strength <when attacking>",
+      "Self-destructs when attacking",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>"
     ]
@@ -157,9 +191,10 @@
     "movement": 3,
     "strength": 4,
     "requiredTech": "Neural Parasitology",
-    "uniqueTo": "Spore-Borne Parasite",
+    "uniqueTo": "z_ Spore-Borne Parasite",
     "uniques": [
-      "[+200]% Strength <when attacking>",
+      "[+300]% Strength <when attacking>",
+      "Self-destructs when attacking",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>"
     ]
   },
@@ -170,10 +205,11 @@
     "movement": 4,
     "strength": 4,
     "uniques": [
-      "[+400]% Strength <when attacking>"
+      "[+500]% Strength <when attacking>",
+      "Self-destructs when attacking"
     ],
     "requiredTech": "Hive-Mind Engineering",
-    "uniqueTo": "Spore-Borne Parasite"
+    "uniqueTo": "z_ Spore-Borne Parasite"
   },
   {
     "name": "Ethereal Spore Mother",
@@ -181,7 +217,7 @@
     "cost": 60,
     "movement": 4,
     "strength": 2,
-    "uniqueTo": "Spore-Borne Parasite",
+    "uniqueTo": "z_ Spore-Borne Parasite",
     "replaces": "Survey Vessel",
     "uniques": [
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
@@ -200,7 +236,9 @@
       "Can transform to [Combatforming Swarm-Bio] <after adopting [Bio-Ascendancy]>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "Can build [Land] improvements on tiles",
-      "Can build [Water] improvements on tiles <hidden from users>"
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]",
+      "May create improvements on water resources <hidden from users>"
     ]
   },
   {
@@ -215,7 +253,8 @@
       "[+1] Sight",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "Can build [Land] improvements on tiles",
-      "Can build [Water] improvements on tiles <hidden from users>"
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -223,7 +262,7 @@
     "unitType": "Scout",
     "movement": 3,
     "strength": 7,
-    "cost": 15,
+    "cost": 20,
     "upgradesTo": "Data Archivist",
     "obsoleteWith": "Cryogenics",
     "uniques": [
@@ -233,7 +272,8 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+1] Sight",
-      "Never appears as a Barbarian unit"
+      "Never appears as a Barbarian unit",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -244,14 +284,15 @@
     "upgradesTo": "EM Warfare and Command Vessel",
     "movement": 5,
     "strength": 10,
-    "cost": 40,
+    "cost": 50,
     "uniques": [
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
-      "[+4] Sight"
+      "[+4] Sight",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -262,18 +303,17 @@
     "obsoleteWith": "SL Ping",
     "movement": 5,
     "strength": 12,
-    "cost": 65,
+    "cost": 85,
     "uniques": [
-      "[+15]% Strength bonus for [Military] units within [2] tiles",
-      "[+15]% Strength bonus for [Sub] units within [2] tiles",
-      "[+8]% Strength bonus for [Missile] units within [8] tiles",
+      "[This Unit] gains the [Master Coordinator I] promotion",
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+5] Sight",
-      "Can see invisible [Stealth Drone] units"
+      "Can see invisible [Stealth Drone] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -282,18 +322,18 @@
     "requiredTech": "SL Ping",
     "movement": 6,
     "strength": 14,
-    "cost": 100,
+    "cost": 130,
     "uniques": [
-      "[+15]% Strength bonus for [Military] units within [2] tiles",
-      "[+15]% Strength bonus for [Sub] units within [2] tiles",
-      "[+12]% Strength bonus for [Missile] units within [10] tiles",
+      "[This Unit] gains the [Master Coordinator I] promotion",
+      "[This Unit] gains the [Master Coordinator II] promotion",
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+6] Sight",
-      "Can see invisible [Stealth Drone] units"
+      "Can see invisible [Stealth Drone] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -309,7 +349,8 @@
       "[This Unit] takes [100] damage <upon turn start>",
       "May capture killed [Military] units",
       "May capture killed [Bio-Unit] units",
-      "Unbuildable"
+      "Unbuildable",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -320,7 +361,8 @@
     "cost": 50,
     "requiredTech": "Neural Parasitology",
     "uniques": [
-      "Can transform to [Bio Breach] <for [0] movement>"
+      "Can transform to [Bio Breach] <for [0] movement>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -337,7 +379,8 @@
       "May capture killed [Military] units",
       "May capture killed [Civilian] units",
       "May capture killed [Settler] units",
-      "Unbuildable"
+      "Unbuildable",
+      "Comment [Cannot be built by any nation.]"
     ]
   },
   {
@@ -348,7 +391,8 @@
     "cost": 100,
     "requiredTech": "Expert Systems",
     "uniques": [
-      "Can transform to [Mech Breach] <for [0] movement>"
+      "Can transform to [Mech Breach] <for [0] movement>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -365,7 +409,8 @@
       "Invisible to non-adjacent units",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
-      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>"
+      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -383,7 +428,8 @@
       "Invisible to non-adjacent units",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
-      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>"
+      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -399,7 +445,8 @@
       "Invisible to non-adjacent units",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
-      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>"
+      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -416,7 +463,8 @@
       "Destroys [in all cities] cities instead of capturing",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
-      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>"
+      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -434,7 +482,8 @@
       "Destroys [in all cities] cities instead of capturing",
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
-      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>"
+      "[+2] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -454,7 +503,8 @@
       "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
-      "[+1] Sight"
+      "[+1] Sight",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -465,6 +515,7 @@
     "range": 4,
     "movement": 4,
     "cost": 125,
+    "upgradesTo": "Quarrel Drone-Swarm",
     "requiredTech": "Artificial Super Intelligence",
     "uniques": [
       "[+90]% Strength <when defending>",
@@ -473,8 +524,193 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+1] Sight",
-      "Can carry [2] [Slug] units"
+      "Can carry [2] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
+  },
+  {
+    "name": "Flechette Spreader",
+    "unitType": "Thinking Drone",
+    "uniques": [
+      "Can instantly construct a [Deployed Flechettes] improvement",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+2] Sight",
+      "Comment [Can be built by Caldera Hegemony, Helios Glassworks]",
+      "Unavailable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+      "Unavailable <for [z_ Galactic Paperclip Initiative] Civilizations> <hidden from users>",
+      "Unavailable <for [Barbarians] Civilizations> <hidden from users>",
+      "Unavailable <for [Flat-Universe Society] Civilizations> <hidden from users>",
+      "Unavailable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>",
+      "Unavailable <for [Aegis Directorate] Civilizations> <hidden from users>",
+      "Unavailable <for [Mycelia Trade Guild] Civilizations> <hidden from users>",
+      "Unavailable <for [The Driftwood Compact] Civilizations> <hidden from users>",
+      "Unavailable <for [The Ironbound Concord] Civilizations> <hidden from users>",
+      "Unavailable <for [The Roche Choir] Civilizations> <hidden from users>",
+      "May create improvements on water resources <hidden from users>"
+    ],
+    "strength": 12,
+    "rangedStrength": 20,
+    "range": 6,
+    "movement": 4,
+    "cost": 500,
+    "upgradesTo": "Flechette Humbler",
+    "requiredResource": "Uranium",
+    "requiredResourceCost": 5,
+    "requiredTech": "Directed Plasma",
+    "obsoleteWith": "Exotic Matter Condenser"
+  },
+  {
+    "name": "Flechette Humbler",
+    "unitType": "Thinking Drone",
+    "uniques": [
+      "Can instantly construct a [Deployed Flechettes] improvement",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-2] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Sight <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+2] Sight",
+      "Comment [Can be built by Caldera Hegemony, Helios Glassworks]",
+      "Unavailable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+      "Unavailable <for [z_ Galactic Paperclip Initiative] Civilizations> <hidden from users>",
+      "Unavailable <for [Barbarians] Civilizations> <hidden from users>",
+      "Unavailable <for [Flat-Universe Society] Civilizations> <hidden from users>",
+      "Unavailable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>",
+      "Unavailable <for [Aegis Directorate] Civilizations> <hidden from users>",
+      "Unavailable <for [Mycelia Trade Guild] Civilizations> <hidden from users>",
+      "Unavailable <for [The Driftwood Compact] Civilizations> <hidden from users>",
+      "Unavailable <for [The Ironbound Concord] Civilizations> <hidden from users>",
+      "Unavailable <for [The Roche Choir] Civilizations> <hidden from users>",
+      "May create improvements on water resources <hidden from users>"
+    ],
+    "strength": 18,
+    "rangedStrength": 25,
+    "range": 5,
+    "movement": 4,
+    "cost": 640,
+    "upgradesTo": "Flechette Leviathan",
+    "requiredResource": "Antimatter",
+    "requiredResourceCost": 1,
+    "requiredTech": "Exotic Matter Condenser",
+    "obsoleteWith": "Graviton Manipulation"
+  },
+  {
+    "name": "Flechette Leviathan",
+    "unitType": "Thinking Drone",
+    "uniques": [
+      "Can instantly construct a [Deployed Flechettes] improvement",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-3] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Sight <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+4] Sight",
+      "[1] additional attacks per turn",
+      "Comment [Can be built by Caldera Hegemony, Helios Glassworks]",
+      "Unavailable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+      "Unavailable <for [z_ Galactic Paperclip Initiative] Civilizations> <hidden from users>",
+      "Unavailable <for [Barbarians] Civilizations> <hidden from users>",
+      "Unavailable <for [Flat-Universe Society] Civilizations> <hidden from users>",
+      "Unavailable <for [Cryo-Logic Assembly] Civilizations> <hidden from users>",
+      "Unavailable <for [Aegis Directorate] Civilizations> <hidden from users>",
+      "Unavailable <for [Mycelia Trade Guild] Civilizations> <hidden from users>",
+      "Unavailable <for [The Driftwood Compact] Civilizations> <hidden from users>",
+      "Unavailable <for [The Ironbound Concord] Civilizations> <hidden from users>",
+      "Unavailable <for [The Roche Choir] Civilizations> <hidden from users>",
+      "May create improvements on water resources <hidden from users>"
+    ],
+    "strength": 20,
+    "rangedStrength": 25,
+    "range": 5,
+    "movement": 7,
+    "cost": 750,
+    "requiredTech": "Graviton Manipulation"
+  },
+  {
+    "strength": 4,
+    "rangedStrength": 10,
+    "range": 5,
+    "movement": 4,
+    "cost": 125,
+    "uniques": [
+      "[1] additional attacks per turn",
+      "[+90]% Strength <when defending>",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+1] Sight",
+      "Comment [Can be built by Aegis Directorate, Cryo-Logic Assembly]",
+      "Unavailable <for [z_ Spore-Borne Parasite] Civilizations> <hidden from users>",
+      "Unavailable <for [z_ Galactic Paperclip Initiative] Civilizations> <hidden from users>",
+      "Unavailable <for [Barbarians] Civilizations> <hidden from users>",
+      "Unavailable <for [Flat-Universe Society] Civilizations> <hidden from users>",
+      "Unavailable <for [Caldera Hegemony] Civilizations> <hidden from users>",
+      "Unavailable <for [Helios Glassworks] Civilizations> <hidden from users>",
+      "Unavailable <for [Mycelia Trade Guild] Civilizations> <hidden from users>",
+      "Unavailable <for [The Driftwood Compact] Civilizations> <hidden from users>",
+      "Unavailable <for [The Ironbound Concord] Civilizations> <hidden from users>",
+      "Unavailable <for [The Roche Choir] Civilizations> <hidden from users>"
+    ],
+    "name": "Quarrel Drone-Swarm",
+    "unitType": "Thinking Drone",
+    "upgradesTo": "Sentinel Drone-Swarm",
+    "requiredTech": "Athermal Lens"
+  },
+  {
+    "strength": 6,
+    "rangedStrength": 14,
+    "range": 5,
+    "movement": 4,
+    "cost": 125,
+    "uniques": [
+      "[1] additional attacks per turn",
+      "[+90]% Strength <when defending>",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+1] Sight",
+      "Unbuildable",
+      "Cannot be purchased",
+      "Comment [Can only be built via upgrade.]"
+    ],
+    "name": "Sentinel Drone-Swarm",
+    "unitType": "Thinking Drone",
+    "upgradesTo": "Sentinel Drone-Fleet",
+    "requiredTech": "Macro Swarming"
+  },
+  {
+    "strength": 8,
+    "rangedStrength": 18,
+    "range": 5,
+    "movement": 4,
+    "cost": 125,
+    "uniques": [
+      "[1] additional attacks per turn",
+      "[+90]% Strength <when defending>",
+      "Destroys [in all cities] cities instead of capturing",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+1] Sight",
+      "Unbuildable",
+      "Cannot be purchased",
+      "Comment [Can only be built via upgrade.]"
+    ],
+    "name": "Sentinel Drone-Fleet",
+    "unitType": "Thinking Drone",
+    "requiredTech": "Graviton Manipulation"
   },
   {
     "name": "Barbarian Fighter",
@@ -572,7 +808,8 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[1] additional attacks per turn",
-      "Can carry [2] [Slug] units"
+      "Can carry [2] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -580,7 +817,7 @@
     "unitType": "Military",
     "strength": 8,
     "rangedStrength": 16,
-    "range": 4,
+    "range": 5,
     "movement": 3,
     "cost": 300,
     "upgradesTo": "EM Destroyer",
@@ -596,7 +833,8 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+1] Sight",
-      "Can carry [1] [Munition] units"
+      "Can carry [1] [Munition] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -604,7 +842,7 @@
     "unitType": "Military",
     "strength": 14,
     "rangedStrength": 20,
-    "range": 5,
+    "range": 6,
     "movement": 3,
     "cost": 400,
     "upgradesTo": "Neutron Destroyer",
@@ -619,7 +857,8 @@
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[+1] Sight",
       "Double movement in [Nebula]",
-      "Can carry [1] [Stored Breach Pod] units"
+      "Can carry [1] [Stored Breach Pod] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -627,15 +866,17 @@
     "unitType": "Military",
     "strength": 18,
     "rangedStrength": 20,
-    "range": 4,
+    "range": 5,
     "movement": 4,
-    "cost": 460,
+    "cost": 500,
     "upgradesTo": "Annihilation Dreadnaught",
     "requiredResource": "Uranium",
     "requiredResourceCost": 5,
     "requiredTech": "Directed Plasma",
     "obsoleteWith": "Exotic Matter Condenser",
     "uniques": [
+      "Unavailable <for [Helios Glassworks] Civilizations>",
+      "Unavailable <for [Caldera Hegemony] Civilizations>",
       "Destroys [in all cities] cities instead of capturing",
       "[-1] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-1] Sight <in [High Flux Space] tiles> <hidden from users>",
@@ -645,7 +886,8 @@
       "[+2] Sight",
       "Can carry [1] extra [Stored Breach Pod] units",
       "Can carry [1] [Munition] units",
-      "Can carry [2] extra [Slug] units"
+      "Can carry [2] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Helios Glassworks, Caldera Hegemony, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -653,15 +895,17 @@
     "unitType": "Military",
     "strength": 25,
     "rangedStrength": 25,
-    "range": 3,
+    "range": 4,
     "movement": 4,
-    "cost": 540,
+    "cost": 640,
     "upgradesTo": "Warp Dreadnaught",
     "requiredResource": "Antimatter",
     "requiredResourceCost": 1,
     "requiredTech": "Exotic Matter Condenser",
     "obsoleteWith": "Graviton Manipulation",
     "uniques": [
+      "Unavailable <for [Helios Glassworks] Civilizations>",
+      "Unavailable <for [Caldera Hegemony] Civilizations>",
       "Destroys [in all cities] cities instead of capturing",
       "[-2] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
@@ -672,7 +916,8 @@
       "[+2] Sight",
       "Can carry [1] extra [Stored Breach Pod] units",
       "Can carry [2] [Munition] units",
-      "Can carry [3] extra [Slug] units"
+      "Can carry [3] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Helios Glassworks, Caldera Hegemony, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -680,11 +925,13 @@
     "unitType": "Military",
     "strength": 25,
     "rangedStrength": 25,
-    "range": 3,
-    "movement": 5,
-    "cost": 650,
+    "range": 4,
+    "movement": 7,
+    "cost": 750,
     "requiredTech": "Graviton Manipulation",
     "uniques": [
+      "Unavailable <for [Helios Glassworks] Civilizations>",
+      "Unavailable <for [Caldera Hegemony] Civilizations>",
       "Destroys [in all cities] cities instead of capturing",
       "[-3] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
       "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
@@ -697,7 +944,8 @@
       "[1] additional attacks per turn",
       "Can carry [1] [Stored Breach Pod] units",
       "Can carry [1] [Munition] units",
-      "Can carry [2] extra [Slug] units"
+      "Can carry [2] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -711,7 +959,8 @@
     "requiredTech": "Fluid-State Machinery",
     "uniques": [
       "[1] additional attacks per turn",
-      "[-1] Sight"
+      "[-1] Sight",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -725,7 +974,8 @@
     "requiredTech": "Fluid-State Machinery",
     "uniques": [
       "[1] additional attacks per turn",
-      "[-1] Sight"
+      "[-1] Sight",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -739,7 +989,8 @@
     "requiredTech": "Fluid-State Machinery",
     "uniques": [
       "[1] additional attacks per turn",
-      "Can carry [5] [Slug] units"
+      "Can carry [5] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -748,11 +999,12 @@
     "strength": 14,
     "movement": 3,
     "cost": 300,
-    "uniqueTo": "Galactic Paperclip Initiative",
+    "uniqueTo": "z_ Galactic Paperclip Initiative",
     "requiredTech": "Kaizen - 2",
     "uniques": [
       "[3] additional attacks per turn",
-      "Can carry [1] [Munition] units"
+      "Can carry [1] [Munition] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -762,7 +1014,8 @@
     "movement": 4,
     "cost": 20,
     "uniques": [
-      "Blast radius [2]"
+      "Blast radius [2]",
+      "Comment [Cannot be built by any nation.]"
     ],
     "civilopediaText": [
       {
@@ -779,7 +1032,8 @@
     "requiredTech": "Engagement Boost",
     "obsoleteWith": "Micro Particulate Shielding",
     "uniques": [
-      "Can transform to [Missile] <for [0] movement>"
+      "Can transform to [Missile] <for [0] movement>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ],
     "civilopediaText": [
       {
@@ -794,7 +1048,8 @@
     "movement": 5,
     "cost": 25,
     "uniques": [
-      "Blast radius [2]"
+      "Blast radius [2]",
+      "Comment [Cannot be built by any nation.]"
     ],
     "civilopediaText": [
       {
@@ -811,7 +1066,8 @@
     "requiredTech": "Micro Particulate Shielding",
     "obsoleteWith": "Laser Propulsion",
     "uniques": [
-      "Can transform to [Shielded Missile] <for [0] movement>"
+      "Can transform to [Shielded Missile] <for [0] movement>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ],
     "civilopediaText": [
       {
@@ -826,12 +1082,25 @@
     "movement": 7,
     "cost": 35,
     "uniques": [
-      "Blast radius [3]"
+      "Blast radius [3]",
+      "Comment [Cannot be built by any nation.]"
     ],
     "civilopediaText": [
       {
         "text": "Compact tactical ordinance. When deployed from carrier hulls, they take damage over time, simulating strict operational fuel constraints and demanding active tactical positioning compared to standard units."
       }
+    ]
+  },
+  {
+    "name": "Missile Bundle",
+    "unitType": "Civilian",
+    "movement": 2,
+    "strength": 2,
+    "cost": 100,
+    "requiredTech": "Laser Propulsion",
+    "uniques": [
+      "Can instantly construct a [Deployed Bundle] improvement <in [unimproved] tiles> <by consuming this unit>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -842,7 +1111,8 @@
     "cost": 35,
     "requiredTech": "Laser Propulsion",
     "uniques": [
-      "Can transform to [Laser Propelled Missile] <for [0] movement>"
+      "Can transform to [Laser Propelled Missile] <for [0] movement>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ],
     "civilopediaText": [
       {
@@ -866,7 +1136,8 @@
       "[+6] Sight",
       "Can carry [3] [Munition] units",
       "Can carry [1] extra [Stored Breach Pod] units",
-      "Can carry [2] extra [Slug] units"
+      "Can carry [2] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ],
     "obsoleteWith": "Laser Propulsion",
     "civilopediaText": [
@@ -894,7 +1165,8 @@
       "Can move after attacking",
       "Can carry [4] [Munition] units",
       "Can carry [2] extra [Stored Breach Pod] units",
-      "Can carry [4] extra [Slug] units"
+      "Can carry [4] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ],
     "civilopediaText": [
       {
@@ -917,7 +1189,8 @@
       "[+10] Sight",
       "Can carry [5] [Munition] units",
       "Can carry [2] extra [Stored Breach Pod] units",
-      "Can carry [7] extra [Slug] units"
+      "Can carry [7] extra [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ],
     "obsoleteWith": "C-Fractional Thrust",
     "civilopediaText": [
@@ -931,9 +1204,9 @@
     "unitType": "Artillery",
     "strength": 7,
     "rangedStrength": 17,
-    "range": 4,
+    "range": 3,
     "movement": 4,
-    "cost": 400,
+    "cost": 450,
     "requiredTech": "C-Fractional Thrust",
     "upgradesTo": "Broadside Hull",
     "uniques": [
@@ -947,7 +1220,8 @@
       "No damage penalty for wounded units",
       "Can carry [1] [Stored Breach Pod] units",
       "Can carry [2] [Munition] units",
-      "Can carry [6] [Slug] units"
+      "Can carry [4] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
     ]
   },
   {
@@ -955,9 +1229,9 @@
     "unitType": "Artillery",
     "strength": 10,
     "rangedStrength": 20,
-    "range": 4,
+    "range": 3,
     "movement": 2,
-    "cost": 480,
+    "cost": 530,
     "requiredResource": "Antimatter",
     "requiredResourceCount": 1,
     "requiredTech": "C-Fractional Thrust",
@@ -974,7 +1248,120 @@
       "Ranged attacks may be performed over obstacles <hidden from users>",
       "No damage penalty for wounded units",
       "Can carry [1] [Stored Breach Pod] units",
-      "Can carry [10] [Slug] units"
+      "Can carry [8] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, and Cryo-Logic Assembly.]"
+    ]
+  },
+  {
+    "name": "Cybernetic Threader",
+    "requiredTech": "Neural Parasitology",
+    "unitType": "Cybernetic-Unit",
+    "strength": 13,
+    "movement": 6,
+    "cost": 180,
+    "upgradesTo": "Cybernetic Frigate",
+    "uniques": [
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir]"
+    ]
+  },
+  {
+    "name": "Cybernetic Frigate",
+    "requiredTech": "Hive-Mind Engineering",
+    "unitType": "Cybernetic-Unit",
+    "strength": 22,
+    "movement": 5,
+    "cost": 540,
+    "requiredResource": "Uranium",
+    "requiredResourceCost": 5,
+    "upgradesTo": "Bio-Mechanical Weaponship",
+    "uniques": [
+      "[-2] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Sight <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+2] Sight",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir]"
+    ]
+  },
+  {
+    "name": "Bio-Mechanical Weaponship",
+    "requiredTech": "Bio-Singularity",
+    "unitType": "Cybernetic-Unit",
+    "strength": 28,
+    "movement": 5,
+    "cost": 650,
+    "requiredResource": "Antimatter",
+    "requiredResourceCost": 1,
+    "uniques": [
+      "[-3] Sight <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Sight <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Sight <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[+3] Sight",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir.]"
+    ]
+  },
+  {
+    "name": "Little Blue",
+    "unitType": "Cybernetic-Unit",
+    "requiredTech": "Xeno-Genetics",
+    "cost": 85,
+    "movement": 3,
+    "uniques": [
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[-2] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
+      "Can build [Land] improvements on tiles",
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Invisible to non-adjacent units",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir.]",
+      "May create improvements on water resources <hidden from users>"
+    ]
+  },
+  {
+    "name": "Little Green",
+    "unitType": "Cybernetic-Unit",
+    "requiredTech": "Neural Parasitology",
+    "cost": 55,
+    "movement": 3,
+    "uniques": [
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[-2] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
+      "Can build [Land] improvements on tiles",
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir.]",
+      "May create improvements on water resources <hidden from users>"
+    ]
+  },
+  {
+    "name": "Little Red",
+    "unitType": "Cybernetic-Unit",
+    "requiredTech": "Hive-Mind Engineering",
+    "cost": 85,
+    "rangedStrength": 8,
+    "strength": 2,
+    "range": 2,
+    "movement": 3,
+    "uniques": [
+      "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
+      "[-2] Movement <in [Extreme Flux Space] tiles> <hidden from users>",
+      "[-2] Movement <in [High Flux Space] tiles> <hidden from users>",
+      "[-1] Movement <in [Moderate Flux Space] tiles> <hidden from users>",
+      "Can build [Land] improvements on tiles",
+      "Can build [Water] improvements on tiles <hidden from users>",
+      "Comment [Can be built by The Ironbound Concord, The Roche Choir.]",
+      "May create improvements on water resources <hidden from users>"
     ]
   },
   {
@@ -991,7 +1378,8 @@
       "[-1] Movement <in [High Flux Space] tiles> <hidden from users>",
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[10] HP when healing",
-      "Can carry [3] [Slug] units"
+      "Can carry [3] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Cryo-Logic Assembly, The Ironbound Concord, and The Roche Choir.]"
     ],
     "civilopediaText": [
       {
@@ -1013,7 +1401,8 @@
       "[+1] Movement <in [Magnetic Acceleration Relay] tiles>",
       "[20] HP when healing",
       "Can carry [1] [Stored Breach Pod] units",
-      "Can carry [5] [Slug] units"
+      "Can carry [5] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Cryo-Logic Assembly, The Ironbound Concord, and The Roche Choir.]"
     ],
     "civilopediaText": [
       {
@@ -1041,7 +1430,8 @@
       "[+2] Sight",
       "[30] HP when healing",
       "Can carry [1] [Stored Breach Pod] units",
-      "Can carry [7] [Slug] units"
+      "Can carry [7] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Cryo-Logic Assembly, The Ironbound Concord, and The Roche Choir.]"
     ],
     "civilopediaText": [
       {
@@ -1054,7 +1444,7 @@
     "unitType": "Bio-Unit",
     "strength": 33,
     "movement": 5,
-    "cost": 700,
+    "cost": 800,
     "requiredTech": "Bio-Singularity",
     "requiredResource": "Antimatter",
     "requiredResourceCost": 1,
@@ -1069,7 +1459,8 @@
       "[+3] Sight",
       "[40] HP when healing",
       "Can carry [2] [Stored Breach Pod] units",
-      "Can carry [6] [Slug] units"
+      "Can carry [6] [Slug] units",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite, Barbarians, Aegis Directorate, Cryo-Logic Assembly, The Ironbound Concord, and The Roche Choir.]"
     ],
     "civilopediaText": [
       {
@@ -1084,14 +1475,15 @@
     "range": 3,
     "rangedStrength": 3,
     "movement": 1,
-    "cost": 5,
+    "cost": 7,
     "obsoleteWith": "Bio-Hybridization",
     "uniques": [
       "[+4] Range <when carried by [Broadside Hull] units>",
       "[+500]% Strength <when carried by [Broadside Hull] units>",
       "[+3] Range <when carried by [Cannonade Vessel] units>",
       "[+480]% Strength <when carried by [Cannonade Vessel] units>",
-      "[+300]% Strength <when carried by [Orbital Fortress] units>"
+      "[+300]% Strength <when carried by [Orbital Fortress] units>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1101,7 +1493,7 @@
     "rangedStrength": 3,
     "range": 3,
     "movement": 1,
-    "cost": 5,
+    "cost": 7,
     "obsoleteWith": "Bio-Hybridization",
     "requiredTech": "Xeno-Genetics",
     "uniques": [
@@ -1110,7 +1502,8 @@
       "[+500]% Strength <when carried by [Broadside Hull] units>",
       "[+3] Range <when carried by [Cannonade Vessel] units>",
       "[+480]% Strength <when carried by [Cannonade Vessel] units>",
-      "[+300]% Strength <when carried by [Orbital Fortress] units>"
+      "[+300]% Strength <when carried by [Orbital Fortress] units>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1120,7 +1513,7 @@
     "strength": 5,
     "movement": 1,
     "range": 7,
-    "cost": 7,
+    "cost": 10,
     "requiredTech": "Bio-Hybridization",
     "uniques": [
       "May capture killed [All] units",
@@ -1128,7 +1521,8 @@
       "[+500]% Strength <when carried by [Broadside Hull] units>",
       "[+3] Range <when carried by [Cannonade Vessel] units>",
       "[+480]% Strength <when carried by [Cannonade Vessel] units>",
-      "[+300]% Strength <when carried by [Orbital Fortress] units>"
+      "[+300]% Strength <when carried by [Orbital Fortress] units>",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1142,7 +1536,8 @@
       "Cannot be purchased",
       "Uncapturable",
       "Can be added to [The Spaceship] in the Capital",
-      "Limited to [2] per Civilization"
+      "Limited to [2] per Civilization",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1156,7 +1551,8 @@
       "Cannot be purchased",
       "Uncapturable",
       "Can be added to [The Spaceship] in the Capital",
-      "Limited to [1] per Civilization"
+      "Limited to [1] per Civilization",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1170,7 +1566,8 @@
       "Cannot be purchased",
       "Uncapturable",
       "Can be added to [The Spaceship] in the Capital",
-      "Limited to [3] per Civilization"
+      "Limited to [3] per Civilization",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   },
   {
@@ -1184,7 +1581,8 @@
       "Cannot be purchased",
       "Uncapturable",
       "Can be added to [The Spaceship] in the Capital",
-      "Limited to [3] per Civilization"
+      "Limited to [3] per Civilization",
+      "Comment [Cannot be built for z_ Spore-Borne Parasite and Barbarians.]"
     ]
   }
 ]
